@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h1 class="app-title">Todo List</h1>
+
+            <!-- Todo Form -->
+             <div class="add-todo-section">
+                <form id="todoForm" class="todo-form">
+                    <input type="text" id="todoInput" placeholder="Add a todo..." required>
+                    <input type="date" id="dateInput" required>
+                    <button type="submit" class="add-btn">+</button>
+                </form>
+
+                <!-- if error -->
+                 <div id="errorMessage" class="error-message"></div>
+             </div>
+
+             <!-- filter dan delete -->
+              <div class="controls">
+                <select id="filterSelect" class="filter-btn">
+                    <option value="all">ALL</option>
+                    <option value="pending">PENDING</option>
+                    <option value="completed">COMPLETED</option>
+                </select>
+                <button id="deleteAllBtn" class="delete-all-btn">DELETE ALL</button>
+              </div>
+              
+              <!-- Todo List Table -->
+            <div class="todo-table">
+                <div class="table-header">
+                    <div class="header-cell">TASK</div>
+                    <div class="header-cell">DUE DATE</div>
+                    <div class="header-cell">STATUS</div>
+                    <div class="header-cell">ACTIONS</div>
+                </div>
+
+                <div id="todoList" class="table-body">
+                    <div class="no-tasks">No task found</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
